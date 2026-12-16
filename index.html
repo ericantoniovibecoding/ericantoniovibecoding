@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos de Eric Antonio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 20px;max-width:1080px;background:white;color:#080808;font:14px/1.55 Verdana,sans-serif}
+header,footer,h2,li,ul,aside{display:flex;align-items:center;gap:9px}
+header,footer,aside{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid #a4a4a4;font-size:13px}
+strong{font:bold 19px Arial}
+strong span,h1 span{color:#003de5}
+a{color:#0000cc;text-underline-offset:2px}
+a:hover{color:#a32d00}
+h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
+h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#eee;border-bottom:1px solid #aaa}
+svg{width:21px;height:21px}
+.art{height:184px;display:grid;place-content:center;justify-items:center;border-bottom:1px solid #bbb}
+.a0{background:#e5edff}
+.palette{display:flex;border:6px solid white;box-shadow:2px 3px 0 #18264333}
+i{width:36px;height:76px}
+code{background:white;padding:2px 9px;margin-top:10px;font-weight:bold}
+.a1{background:linear-gradient(130deg,#ffe4a8,#ff8661)}
+.note{background:white;padding:12px 20px;width:185px;box-shadow:3px 4px #84301740;font:11px Verdana;border-radius:6px}
+.note b{float:left;color:#ff6719;font:bold 34px Georgia;margin-right:6px}
+.note::first-line{font:bold 17px Georgia}
+hr{border:0;border-top:1px solid #ddd}
+.a2{background:radial-gradient(#bacac4 1px,transparent 1px) 0 0/12px 12px,#e6f4ee}
+.a2 svg{background:white;padding:12px;width:122px;height:122px;box-shadow:3px 3px #162c5533}
+p{margin:17px;flex:1}
+ul{list-style:none;padding:0;margin:6px 16px 18px;font-size:12px;gap:12px;flex-wrap:wrap}
+li{gap:4px}li svg{width:17px;height:17px}
+footer{padding:13px 16px;border-top:1px solid #ccc;font-size:13px}
+.button{background:linear-gradient(white,#ddd);border:1px solid;border-color:#aaa #333 #333 #aaa;padding:5px 13px;color:black;text-decoration:none;font-weight:bold}
+.button:hover{background:#e6ecff;color:#0000cc}
+.button:active{border-color:#333 #aaa #aaa #333}
+aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-size:12px;flex-wrap:wrap}
+@media(max-width:940px){section{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}}
+@media(max-width:600px){h1{margin-top:26px}body{padding:0 14px}}
+</style>
+<header><strong><span>&lt;/&gt;</span> Eric Antonio</strong><a href="https://github.com/ericantoniovibecoding">GitHub ↗</a></header>
+<main><h1>Mis proyectos<span>.</span></h1>
+<section aria-label="Aplicaciones web">
+<article>
+<h2><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16 16" fill="#003de5" shape-rendering="crispEdges">
+  
+  <path d="M5 0h3v4H7v5H6v5H5v2H2v-2h1V9h1V4h1z
+           M11 0h3v4h-1v5h-1v5h-1v2H8v-2h1V9h1V4h1z
+           M1 4h15v3H1z M0 10h15v3H0z"/>
+</svg>
+Colorín</h2>
+<div class="art a0" aria-hidden="true"><div class="palette"><i style="background:#173780"></i><i style="background:#315fff"></i><i style="background:#83c8ff"></i><i style="background:#ffe997"></i><i style="background:#ff7647"></i></div><code>#315FFF</code></div>
+<p>Extrae la paleta de una imagen o elige el color de un píxel sin subir la foto a ningún servidor.</p>
+<ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#8951f7" d="M0 3l12 20L24 3 12 6z"/><path fill="#ffca00" d="M10 1h8l-5 7h4l-9 12 3-9H7z"/></svg>Vite</li></ul>
+<footer><a class="button" aria-label="Probar Colorín" href="https://ericantoniovibecoding.github.io/Colorin./">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/Colorin." aria-label="Ver código de Colorín">Ver código</a></footer>
+</article>
+<article>
+<h2><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="#ff6719">
+ <path d="M2 12Q0 11 2 9.8L18 2a4 4 0 0 1 4 0l16 7.8Q40 11 38 12L22 20a4 4 0 0 1-4 0Z"/>
+ <path d="m2 18 4-2 12 6a4 4 0 0 0 4 0l12-6 4 2Q40 19 38 20l-16 8a4 4 0 0 1-4 0L2 20Q0 19 2 18"/>
+ <path d="m2 26 4-2 12 6a4 4 0 0 0 4 0l12-6 4 2Q40 27 38 28l-16 8a4 4 0 0 1-4 0L2 28Q0 27 2 26"/>
+</svg>
+StackShot</h2>
+<div class="art a1" aria-hidden="true"><div class="note"><b>“</b><span style="font:bold 17px Georgia">Una idea para<br>compartir.</span><hr>● &nbsp; Eric Antonio</div></div>
+<p>Convierte notas de Substack o textos propios en imágenes. Ajusta el fondo y la letra y exporta en PNG, JPG o WebP.</p>
+<ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#06a8cd" d="M0 16q4-8 12-4t12-3q-4 12-13 7T0 16M5 9q4-9 11-5t8-2q-3 10-11 6T5 9"/></svg>Tailwind</li></ul>
+<footer><a class="button" aria-label="Probar StackShot" href="https://ericantoniovibecoding.github.io/StackShot/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/StackShot" aria-label="Ver código de StackShot">Ver código</a></footer>
+</article>
+<article>
+<h2><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#ff6719">
+  <path fill-rule="evenodd" d="M1 1h13v13H1zM4 4v7h7V4zM18 1h13v13H18zM21 4v7h7V4zM1 18h13v13H1zM4 21v7h7v-7z"/>
+  <path d="M6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM18 18h5v5h-5zM26 18h5v5h-5zM23 23h4v4h-4zM18 26h5v5h-5zM27 27h4v4h-4z"/>
+</svg>
+QRetro</h2>
+<div class="art a2" aria-hidden="true"><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#162c55">
+  <path fill-rule="evenodd" d="M1 1h13v13H1zM4 4v7h7V4zM18 1h13v13H18zM21 4v7h7V4zM1 18h13v13H1zM4 21v7h7v-7z"/>
+  <path d="M6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM18 18h5v5h-5zM26 18h5v5h-5zM23 23h4v4h-4zM18 26h5v5h-5zM27 27h4v4h-4z"/>
+</svg>
+</div>
+<p>Crea un código QR a partir de un enlace o un texto. Elige el color y descárgalo en PNG o SVG.</p>
+<ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
+<footer><a class="button" aria-label="Probar QRetro" href="https://ericantoniovibecoding.github.io/QRetro/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/QRetro" aria-label="Ver código de QRetro">Ver código</a></footer>
+</article>
+</section></main>
+<aside>3 proyectos públicos<a href="https://github.com/ericantoniovibecoding/ericantoniovibecoding">Código de esta página ↗</a></aside>
+</html>
