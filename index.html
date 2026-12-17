@@ -5,7 +5,13 @@
 <title>Eric Antonio | Vibe Coding · Proyectos</title>
 <style>
 *{box-sizing:border-box}
-body{margin:auto;padding:0 20px;max-width:1080px;background:white;color:#080808;font:13px/1.45 Verdana,Arial,Tahoma,sans-serif}
+html{min-height:100%;background-color:#a9d1f4;background-image:
+  radial-gradient(ellipse 120% 83% at -15% 144%,#78ae55 0 84%,transparent 84.2%),
+  radial-gradient(ellipse 115% 75% at 110% 131%,#a0c774 0 80%,transparent 80.2%),
+  linear-gradient(180deg,#77b0e8 0%,#b1d6f5 60%,#e0eff9 100%);
+  background-repeat:no-repeat;background-size:100% 100%;background-attachment:fixed}
+body{margin:auto;padding:24px 20px;max-width:1080px;background:transparent;color:#080808;font:13px/1.45 Verdana,Arial,Tahoma,sans-serif}
+.catalog-header,.about-me,article,aside{background:#fff;box-shadow:0 2px 6px #173a5524}
 nav,footer,h2,li,ul,aside{display:flex;align-items:center;gap:9px}
 footer,aside{justify-content:space-between}
 nav{flex-wrap:wrap;column-gap:18px}
@@ -14,14 +20,14 @@ h1 span{color:#0000cc}
 a{color:#0000cc;text-underline-offset:2px}
 a:hover{color:#a00000}
 :focus-visible{outline:2px solid #0000cc;outline-offset:3px}
-.catalog-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.catalog-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid #999;margin:0 0 18px;padding:15px 16px}
 .catalog-header nav{margin-left:auto}
 .catalog-header nav a{white-space:nowrap;font-weight:bold}
 .about-me{display:block;border:1px solid #999;margin:0 0 24px;scroll-margin-top:16px}
 .about-icon{color:#0000cc;flex:none;width:21px;height:21px}
 .about-me p{margin:14px 16px;max-width:90ch;line-height:1.6}
-@media(max-width:600px){.catalog-header{column-gap:12px}.catalog-header h1{margin-bottom:18px}.catalog-header nav{margin-bottom:18px}}
-h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px}
+@media(max-width:600px){.catalog-header{column-gap:12px;padding:12px 14px}}
+h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:0}
 section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
 h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#e7e7e7;border-bottom:1px solid #a4a4a4}
@@ -66,9 +72,9 @@ footer{padding:13px 16px;border-top:1px solid #ccc;font-size:13px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:33px;padding:0 15px;background:linear-gradient(#fff,#dcdcdc);border:1px solid #787878;border-radius:3px;box-shadow:inset 0 1px #fff5,0 1px 1px #0002;color:#080808;text-decoration:none;font-weight:bold}
 .button:hover{color:#080808;box-shadow:inset 0 0 0 1px #92bff4,0 1px 2px #0002}
 .button:active{background:linear-gradient(#dcdcdc,#fff)}
-aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-size:12px;flex-wrap:wrap}
+aside{margin:24px 0 0;padding:14px 16px;border:1px solid #aaa;color:#555;font-size:12px;flex-wrap:wrap}
 @media(max-width:680px){section{grid-template-columns:1fr}}
-@media(max-width:600px){h1{margin-top:26px}body{padding:0 14px}}
+@media(max-width:600px){body{padding:14px}}
 </style>
 <main><header class="catalog-header"><h1>Mis proyectos<span>.</span></h1><nav aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a></nav></header>
 <section class="about-me" id="sobre-mi" aria-labelledby="sobre-mi-title">
