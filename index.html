@@ -18,10 +18,40 @@ h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px
 section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
 h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#e7e7e7;border-bottom:1px solid #a4a4a4}
-.project-shot{display:block;aspect-ratio:3/2;background:#f2f2f2;border-bottom:1px solid #bbb;overflow:hidden}
-.project-shot img{display:block;width:100%;height:100%;object-fit:contain}
-.project-shot:hover{outline:2px solid #315fff;outline-offset:-2px}
-.project-shot:focus-visible{outline-offset:-3px}
+.demo{min-height:218px;padding:20px;display:grid;place-items:center;border-bottom:1px solid #bbb;background:#f7f7f7;overflow:hidden}
+.demo-color{background:#f3f5f7}
+.palette-demo{width:100%;max-width:440px;display:grid;gap:12px}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.swatch{appearance:none;display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:0;border:1px solid #a4a4a4;background:white;color:#181818;cursor:pointer;font:inherit;box-shadow:0 1px 2px #0001}
+.swatch:hover{border-color:#003de5;outline:1px solid #003de5}
+.swatch-color{height:90px;background:var(--swatch);display:block}
+.swatch code{font:bold 11px/1.2 Consolas,'Courier New',monospace;text-align:center;padding:8px 0;white-space:nowrap;user-select:all}
+.demo-caption{font-size:11px;color:#444;text-align:center;min-height:16px}
+.stack-demo{background:#f7f4f1}
+.note-canvas{width:100%;max-width:400px;min-height:166px;display:grid;place-items:center;padding:22px;background:linear-gradient(125deg,#ffdf94 0%,#ff8b67 43%,#9061d9 100%);border:1px solid #0002}
+.note-card{width:100%;padding:16px 18px;background:#fff;border-radius:8px;box-shadow:0 6px 20px #0003;font:14px/1.38 Arial,sans-serif}
+.note-author{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.note-avatar{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#ffe5d4;color:#984015;font:bold 14px Arial;flex-shrink:0}
+.note-author strong{display:block;font-size:12px}
+.note-author small{color:#626262;font-size:10px}
+.note-content{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.note-content small{display:block;margin-top:3px;font-size:12px;font-weight:400;letter-spacing:0;color:#333}
+.qr-demo{background:#eef3f8}
+.qr-example{display:grid;grid-template-columns:minmax(100px,160px) minmax(0,1fr);align-items:center;gap:23px;width:100%;max-width:380px}
+.qr-code{width:100%;height:auto;display:block;border:1px solid #aaa;background:white}
+.qr-info{display:grid;gap:8px;text-align:left;overflow-wrap:anywhere}
+.qr-info strong{font: bold 16px Arial,sans-serif}
+.qr-info span{font-size:12px;color:#333}
+.qr-info a{font-size:12px;justify-self:start}
+.linux-demo{background:#e8eef8}
+.terminal-example{width:100%;max-width:400px;border:1px solid #1e4996;box-shadow:2px 3px 0 #7899c633;background:#141a24;color:#edf2f8}
+.terminal-title{font:bold 12px Arial,sans-serif;background:linear-gradient(#3479d6,#1e51b0);border-bottom:1px solid #0e346f;color:white;padding:7px 10px}
+.terminal-body{min-height:138px;padding:16px 14px;font:13px/1.55 Consolas,'Courier New',monospace}
+.terminal-body strong{color:#fff;font-size:14px;display:block}
+.terminal-body .terminal-muted{color:#a7bacd;display:block;margin:2px 0 15px}
+.terminal-prompt{color:#8fdd97;white-space:nowrap}
+.terminal-cursor{display:inline-block;width:8px;height:12px;background:#a5e3a9;vertical-align:-1px;margin-left:4px}
+@media(max-width:420px){.demo{padding:16px;min-height:196px}.swatch-color{height:76px}.swatch code{font-size:10px}.note-canvas{padding:16px}.note-card{padding:12px}.qr-example{gap:12px;grid-template-columns:minmax(105px,128px) minmax(0,1fr)}.terminal-body{padding:13px 10px;font-size:12px}}
 p{margin:17px;flex:1}
 ul{list-style:none;padding:0;margin:6px 16px 18px;font-size:12px;gap:12px;flex-wrap:wrap}
 li{gap:4px}li svg{width:17px;height:17px}
@@ -37,32 +67,72 @@ aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-siz
 <section aria-label="Aplicaciones web">
 <article>
 <h2>1. Colorín</h2>
-<a class="project-shot" href="assets/previews/colorin.jpg?v=f693fd30" target="_blank" rel="noopener" aria-label="Ampliar captura de Colorín"><img src="assets/previews/colorin.jpg?v=f693fd30" alt="Captura real del editor de Colorín con el visor de imagen y la paleta de colores" width="1050" height="700" decoding="async"></a>
+<div class="demo demo-color"><div class="palette-demo">
+  <div class="swatches" role="group" aria-label="Ejemplo de paleta de colores">
+    <button class="swatch" type="button" data-hex="#EA897B" aria-label="Copiar #EA897B"><span class="swatch-color" style="--swatch:#EA897B" aria-hidden="true"></span><code>#EA897B</code></button>
+    <button class="swatch" type="button" data-hex="#F8CA91" aria-label="Copiar #F8CA91"><span class="swatch-color" style="--swatch:#F8CA91" aria-hidden="true"></span><code>#F8CA91</code></button>
+    <button class="swatch" type="button" data-hex="#8873A8" aria-label="Copiar #8873A8"><span class="swatch-color" style="--swatch:#8873A8" aria-hidden="true"></span><code>#8873A8</code></button>
+    <button class="swatch" type="button" data-hex="#268DAB" aria-label="Copiar #268DAB"><span class="swatch-color" style="--swatch:#268DAB" aria-hidden="true"></span><code>#268DAB</code></button>
+    <button class="swatch" type="button" data-hex="#4DC0BE" aria-label="Copiar #4DC0BE"><span class="swatch-color" style="--swatch:#4DC0BE" aria-hidden="true"></span><code>#4DC0BE</code></button>
+  </div>
+  <div class="demo-caption" id="palette-status" role="status" aria-live="polite">Pulsa un color para copiar su código HEX.</div>
+</div></div>
 <p>Descubre los colores dominantes de una imagen, consulta sus códigos HEX y RGB y exporta la paleta.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#8951f7" d="M0 3l12 20L24 3 12 6z"/><path fill="#ffca00" d="M10 1h8l-5 7h4l-9 12 3-9H7z"/></svg>Vite</li></ul>
 <footer><a class="button" aria-label="Probar Colorín" href="https://ericantoniovibecoding.github.io/Colorin./">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/Colorin." aria-label="Ver código de Colorín">Ver código</a></footer>
 </article>
 <article>
 <h2>2. StackShot</h2>
-<a class="project-shot" href="assets/previews/stackshot.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de StackShot"><img src="assets/previews/stackshot.jpg" alt="Captura real del editor de StackShot con una nota de ejemplo" width="1440" height="960" decoding="async"></a>
+<div class="demo stack-demo"><div class="note-canvas" role="img" aria-label="Ejemplo de tarjeta para StackShot: nota sobre un fondo degradado">
+  <div class="note-card"><div class="note-author"><span class="note-avatar" aria-hidden="true">S</span><div><strong>StackShot</strong><small>Nota de ejemplo</small></div></div>
+    <div class="note-content">Crear, aprender y compartir.<small>Las buenas ideas merecen un buen diseño.</small></div>
+  </div>
+</div></div>
 <p>Convierte notas de Substack o textos propios en imágenes. Ajusta el fondo y la letra y exporta en PNG, JPG o WebP.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#06a8cd" d="M0 16q4-8 12-4t12-3q-4 12-13 7T0 16M5 9q4-9 11-5t8-2q-3 10-11 6T5 9"/></svg>Tailwind</li></ul>
 <footer><a class="button" aria-label="Probar StackShot" href="https://ericantoniovibecoding.github.io/StackShot/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/StackShot" aria-label="Ver código de StackShot">Ver código</a></footer>
 </article>
 <article>
 <h2>3. QRetro</h2>
-<a class="project-shot" href="assets/previews/qretro.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de QRetro"><img src="assets/previews/qretro.jpg" alt="Captura real de QRetro personalizando un código QR" width="1440" height="960" decoding="async"></a>
+<div class="demo qr-demo"><div class="qr-example">
+  <img class="qr-code" src="assets/examples/catalogo.svg" alt="Código QR que enlaza al catálogo de proyectos" width="160" height="160">
+  <div class="qr-info"><strong>Escanea este QR</strong><span>Abre este catálogo desde tu móvil.</span><a href="assets/examples/catalogo.svg" download="QRetro-catalogo.svg">Descargar SVG</a></div>
+</div></div>
 <p>Crea un código QR a partir de un enlace o un texto. Elige el color y descárgalo en PNG o SVG.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
 <footer><a class="button" aria-label="Probar QRetro" href="https://ericantoniovibecoding.github.io/QRetro/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/QRetro" aria-label="Ver código de QRetro">Ver código</a></footer>
 </article>
 <article>
 <h2>4. Linux Lab SOM</h2>
-<a class="project-shot" href="assets/previews/linux-lab-som.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de Linux Lab SOM"><img src="assets/previews/linux-lab-som.jpg" alt="Captura real del curso Linux Lab SOM con sus niveles y estética retro" width="1440" height="960" decoding="async"></a>
+<div class="demo linux-demo"><div class="terminal-example" role="img" aria-label="Ejemplo de terminal Linux Lab SOM: 24 niveles y 156 misiones, esperando una entrada">
+  <div class="terminal-title">alumno@som: ~</div>
+  <div class="terminal-body"><strong>Linux Lab SOM</strong><span class="terminal-muted">24 niveles · 156 misiones</span><span class="terminal-prompt">alumno@som:~$<span class="terminal-cursor" aria-hidden="true"></span></span></div>
+</div></div>
 <p>Practica Linux para el examen de Sistemas Operativos Monopuesto con una terminal simulada, niveles y misiones interactivas.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
 <footer><a class="button" aria-label="Probar Linux Lab SOM" href="https://ericantoniovibecoding.github.io/linux-lab-som/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/linux-lab-som" aria-label="Ver código de Linux Lab SOM">Ver código</a></footer>
 </article>
 </section></main>
 <aside>4 proyectos públicos<nav><a href="https://github.com/ericantoniovibecoding">Perfil de GitHub ↗</a><a href="https://github.com/ericantoniovibecoding/ericantoniovibecoding">Código de esta página ↗</a></nav></aside>
+<script>
+document.querySelectorAll('.swatch[data-hex]').forEach(function(button){
+  button.addEventListener('click', async function(){
+    const code = button.dataset.hex;
+    const status = document.getElementById('palette-status');
+    try {
+      await navigator.clipboard.writeText(code);
+      status.textContent = 'Copiado: ' + code;
+    } catch {
+      const selection = window.getSelection();
+      if (selection) {
+        const range = document.createRange();
+        range.selectNodeContents(button.querySelector('code'));
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      status.textContent = 'Seleccionado: ' + code + ' · copia el código.';
+    }
+  });
+});
+</script>
 </html>

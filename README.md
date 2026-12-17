@@ -11,6 +11,6 @@ Hice estos proyectos con ayuda de la IA por curiosidad.
 - [QRetro](https://ericantoniovibecoding.github.io/QRetro/) — generador de códigos QR.
 - [Linux Lab SOM](https://ericantoniovibecoding.github.io/linux-lab-som/) — práctica interactiva de Linux para Sistemas Operativos Monopuesto.
 
-Las imágenes del catálogo son capturas de las aplicaciones reales, tomadas con Chrome mediante `scripts/capturas.mjs` y guardadas en `assets/previews/`. Las entradas de demostración se crean únicamente para mostrar su funcionamiento.
+El catálogo muestra ejemplos visuales en lugar de capturas de pantalla: una paleta con códigos copiables, una nota de demostración, un código QR funcional generado con el mismo codificador de QRetro y una representación de la terminal de Linux Lab SOM.
 
-Para renovar las imágenes, ejecuta `node scripts/capturas.mjs` con Node.js 22 o superior, Chrome y ChromeDriver instalados. Usa `node scripts/capturas.mjs --colorin` para renovar únicamente Colorín. Las nuevas capturas pueden revisarse antes de subirlas al repositorio.
+El QR permite abrir el catálogo y su archivo SVG se puede descargar desde la página. Las capturas anteriores se conservan en `assets/previews/` y el script `scripts/capturas.mjs` queda disponible para renovarlas si se necesitan.
