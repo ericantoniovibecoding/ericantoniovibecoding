@@ -14,6 +14,12 @@ h1 span{color:#0000cc}
 a{color:#0000cc;text-underline-offset:2px}
 a:hover{color:#a00000}
 :focus-visible{outline:2px solid #0000cc;outline-offset:3px}
+.catalog-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.catalog-header nav{margin-left:auto}
+.catalog-header nav a{white-space:nowrap;font-weight:bold}
+.about-me{display:block;border:1px solid #999;margin:24px 0 0;scroll-margin-top:16px}
+.about-me p{margin:14px 16px;max-width:90ch;line-height:1.6}
+@media(max-width:600px){.catalog-header{column-gap:12px}.catalog-header h1{margin-bottom:18px}.catalog-header nav{margin-bottom:18px}}
 h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px}
 section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
@@ -63,7 +69,7 @@ aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-siz
 @media(max-width:680px){section{grid-template-columns:1fr}}
 @media(max-width:600px){h1{margin-top:26px}body{padding:0 14px}}
 </style>
-<main><h1>Mis proyectos<span>.</span></h1>
+<main><header class="catalog-header"><h1>Mis proyectos<span>.</span></h1><nav aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a></nav></header>
 <section aria-label="Aplicaciones web">
 <article>
 <h2><a href="https://ericantoniovibecoding.github.io/Colorin./">Colorín</a></h2>
@@ -112,7 +118,13 @@ aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-siz
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
 <footer><a class="button" aria-label="Probar Linux Lab SOM" href="https://ericantoniovibecoding.github.io/linux-lab-som/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/linux-lab-som" aria-label="Ver código de Linux Lab SOM">Ver código</a></footer>
 </article>
-</section></main>
+</section>
+<section class="about-me" id="sobre-mi" aria-labelledby="sobre-mi-title">
+<h2 id="sobre-mi-title">Sobre mí</h2>
+<p>En esta página puedes ver mis proyectos de vibe coding. No consiste en publicar lo primero que genera la IA: detrás de cada proyecto hay sesiones de pruebas, correcciones y cambios de diseño y funcionamiento. A veces incluso llego a gastar todos los créditos.</p>
+<p>No soy programador; hago estos proyectos por curiosidad y, en ocasiones, para estudiar. Utilizo GitHub Pages para acceder a ellos más rápido y compartirlos. Me gusta ir probando y cambiando las cosas hasta conseguir el resultado que busco. Todo el código de mis proyectos está disponible públicamente en GitHub.</p>
+</section>
+</main>
 <aside>4 proyectos públicos<nav><a href="https://github.com/ericantoniovibecoding">Perfil de GitHub ↗</a><a href="https://github.com/ericantoniovibecoding/ericantoniovibecoding">Código de esta página ↗</a></nav></aside>
 <script>
 document.querySelectorAll('.swatch[data-hex]').forEach(function(button){
