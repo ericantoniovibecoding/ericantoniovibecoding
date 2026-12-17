@@ -11,6 +11,7 @@ concurrency: pages
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -19,7 +20,16 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar navegador para las capturas
+        run: |
+          npm install --no-save --no-package-lock playwright@1.55.0
+          npx playwright install --with-deps chromium
       - run: mkdir public && cp index.html public/
+      - name: Capturar las aplicaciones originales
+        run: node scripts/capturas.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

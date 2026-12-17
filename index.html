@@ -15,22 +15,14 @@ a{color:#0000cc;text-underline-offset:2px}
 a:hover{color:#a00000}
 :focus-visible{outline:2px solid #0000cc;outline-offset:3px}
 h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px}
-section{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
 h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#e7e7e7;border-bottom:1px solid #a4a4a4}
 svg{width:21px;height:21px}
-.art{height:184px;display:grid;place-content:center;justify-items:center;border-bottom:1px solid #bbb}
-.a0{background:#e5edff}
-.palette{display:flex;border:6px solid white;box-shadow:2px 3px 0 #18264333}
-i{width:36px;height:76px}
-code{background:white;padding:2px 9px;margin-top:10px;font-weight:bold}
-.a1{background:linear-gradient(130deg,#ffe4a8,#ff8661)}
-.note{background:white;padding:12px 20px;width:205px;box-shadow:3px 4px #84301740;font:11px Verdana;border-radius:6px}
-.note b{float:left;color:#ff6719;font:bold 34px Georgia;margin-right:6px}
-.note::first-line{font:bold 17px Georgia}
-hr{border:0;border-top:1px solid #ddd}
-.a2{background:radial-gradient(#bacac4 1px,transparent 1px) 0 0/12px 12px,#e6f4ee}
-.a2 svg{background:white;padding:12px;width:122px;height:122px;box-shadow:3px 3px #162c5533}
+.project-shot{display:block;aspect-ratio:3/2;background:#f2f2f2;border-bottom:1px solid #bbb;overflow:hidden}
+.project-shot img{display:block;width:100%;height:100%;object-fit:contain}
+.project-shot:hover{outline:2px solid #315fff;outline-offset:-2px}
+.project-shot:focus-visible{outline-offset:-3px}
 p{margin:17px;flex:1}
 ul{list-style:none;padding:0;margin:6px 16px 18px;font-size:12px;gap:12px;flex-wrap:wrap}
 li{gap:4px}li svg{width:17px;height:17px}
@@ -39,7 +31,7 @@ footer{padding:13px 16px;border-top:1px solid #ccc;font-size:13px}
 .button:hover{color:#080808;box-shadow:inset 0 0 0 1px #92bff4,0 1px 2px #0002}
 .button:active{background:linear-gradient(#dcdcdc,#fff)}
 aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-size:12px;flex-wrap:wrap}
-@media(max-width:940px){section{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}}
+@media(max-width:680px){section{grid-template-columns:1fr}}
 @media(max-width:600px){h1{margin-top:26px}body{padding:0 14px}}
 </style>
 <main><h1>Mis proyectos<span>.</span></h1>
@@ -49,7 +41,7 @@ aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-siz
   <path fill-rule="evenodd" d="M16 1C7.7 1 1 7.5 1 15.5S7.7 30 16 30h2.5a3.5 3.5 0 0 0 2.7-5.8l-1.6-1.8a2 2 0 0 1 1.5-3.4H25a6 6 0 0 0 6-6C31 6.4 24.3 1 16 1ZM9 8a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM17 5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM25 9a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM7 17a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
 </svg>
 Colorín</h2>
-<div class="art a0" aria-hidden="true"><div class="palette"><i style="background:#173780"></i><i style="background:#315fff"></i><i style="background:#83c8ff"></i><i style="background:#ffe997"></i><i style="background:#ff7647"></i></div><code>#315FFF</code></div>
+<a class="project-shot" href="assets/previews/colorin.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de Colorín"><img src="assets/previews/colorin.jpg" alt="Captura real del editor de Colorín con el visor de imagen y la paleta de colores" width="1440" height="960" decoding="async"></a>
 <p>Extrae la paleta de una imagen o elige el color de un píxel sin subir la foto a ningún servidor.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#8951f7" d="M0 3l12 20L24 3 12 6z"/><path fill="#ffca00" d="M10 1h8l-5 7h4l-9 12 3-9H7z"/></svg>Vite</li></ul>
 <footer><a class="button" aria-label="Probar Colorín" href="https://ericantoniovibecoding.github.io/Colorin./">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/Colorin." aria-label="Ver código de Colorín">Ver código</a></footer>
@@ -61,7 +53,7 @@ Colorín</h2>
  <path d="m2 26 4-2 12 6a4 4 0 0 0 4 0l12-6 4 2Q40 27 38 28l-16 8a4 4 0 0 1-4 0L2 28Q0 27 2 26"/>
 </svg>
 StackShot</h2>
-<div class="art a1" aria-hidden="true"><div class="note"><b>“</b><span style="font:bold 17px Georgia">Una idea para<br>compartir.</span><hr>● &nbsp; Eric Antonio <span class="sep" aria-hidden="true">|</span> Vibe Coding</div></div>
+<a class="project-shot" href="assets/previews/stackshot.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de StackShot"><img src="assets/previews/stackshot.jpg" alt="Captura real del editor de StackShot con una nota de ejemplo" width="1440" height="960" decoding="async"></a>
 <p>Convierte notas de Substack o textos propios en imágenes. Ajusta el fondo y la letra y exporta en PNG, JPG o WebP.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><g stroke="#0087ad" fill="none" stroke-width="1.4"><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(0 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#0087ad"/></svg>React</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#3178c6"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">TS</text></svg>TypeScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#06a8cd" d="M0 16q4-8 12-4t12-3q-4 12-13 7T0 16M5 9q4-9 11-5t8-2q-3 10-11 6T5 9"/></svg>Tailwind</li></ul>
 <footer><a class="button" aria-label="Probar StackShot" href="https://ericantoniovibecoding.github.io/StackShot/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/StackShot" aria-label="Ver código de StackShot">Ver código</a></footer>
@@ -72,15 +64,22 @@ StackShot</h2>
   <path d="M6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM18 18h5v5h-5zM26 18h5v5h-5zM23 23h4v4h-4zM18 26h5v5h-5zM27 27h4v4h-4z"/>
 </svg>
 QRetro</h2>
-<div class="art a2" aria-hidden="true"><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#162c55">
-  <path fill-rule="evenodd" d="M1 1h13v13H1zM4 4v7h7V4zM18 1h13v13H18zM21 4v7h7V4zM1 18h13v13H1zM4 21v7h7v-7z"/>
-  <path d="M6 6h3v3H6zM23 6h3v3h-3zM6 23h3v3H6zM18 18h5v5h-5zM26 18h5v5h-5zM23 23h4v4h-4zM18 26h5v5h-5zM27 27h4v4h-4z"/>
-</svg>
-</div>
+<a class="project-shot" href="assets/previews/qretro.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de QRetro"><img src="assets/previews/qretro.jpg" alt="Captura real de QRetro personalizando un código QR" width="1440" height="960" decoding="async"></a>
 <p>Crea un código QR a partir de un enlace o un texto. Elige el color y descárgalo en PNG o SVG.</p>
 <ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
 <footer><a class="button" aria-label="Probar QRetro" href="https://ericantoniovibecoding.github.io/QRetro/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/QRetro" aria-label="Ver código de QRetro">Ver código</a></footer>
 </article>
+<article>
+<h2><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#ff6719">
+  <path fill-rule="evenodd" d="M4 3h24a3 3 0 0 1 3 3v20a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3ZM4 10v16h24V10H4Z"/>
+  <path d="m8 13 6 5-6 5-2-2 4-3-4-3ZM16 21h8v3h-8z"/>
+</svg>
+Linux Lab SOM</h2>
+<a class="project-shot" href="assets/previews/linux-lab-som.jpg" target="_blank" rel="noopener" aria-label="Ampliar captura de Linux Lab SOM"><img src="assets/previews/linux-lab-som.jpg" alt="Captura real del curso Linux Lab SOM con sus niveles y estética retro" width="1440" height="960" decoding="async"></a>
+<p>Practica Linux para el examen de Sistemas Operativos Monopuesto con una terminal simulada, niveles y misiones interactivas.</p>
+<ul aria-label="Tecnologías principales"><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#e44d26" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">5</text></svg>HTML5</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#1572b6" d="M1 1h22l-2 20-9 3-9-3z"/><text x="12" y="18" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="15">3</text></svg>CSS3</li><li><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" fill="#f7df1e"/><text x="12" y="18" text-anchor="middle" fill="black" font-family="Arial" font-weight="bold" font-size="15">JS</text></svg>JavaScript</li></ul>
+<footer><a class="button" aria-label="Probar Linux Lab SOM" href="https://ericantoniovibecoding.github.io/linux-lab-som/">Probar web ↗</a><a href="https://github.com/ericantoniovibecoding/linux-lab-som" aria-label="Ver código de Linux Lab SOM">Ver código</a></footer>
+</article>
 </section></main>
-<aside>3 proyectos públicos<nav><a href="https://github.com/ericantoniovibecoding">Perfil de GitHub ↗</a><a href="https://github.com/ericantoniovibecoding/ericantoniovibecoding">Código de esta página ↗</a></nav></aside>
+<aside>4 proyectos públicos<nav><a href="https://github.com/ericantoniovibecoding">Perfil de GitHub ↗</a><a href="https://github.com/ericantoniovibecoding/ericantoniovibecoding">Código de esta página ↗</a></nav></aside>
 </html>
