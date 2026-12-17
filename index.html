@@ -5,18 +5,19 @@
 <title>Eric Antonio | Vibe Coding · Proyectos</title>
 <style>
 *{box-sizing:border-box}
-body{margin:auto;padding:0 20px;max-width:1080px;background:white;color:#080808;font:14px/1.55 Verdana,sans-serif}
+body{margin:auto;padding:0 20px;max-width:1080px;background:white;color:#080808;font:13px/1.45 Verdana,Arial,Tahoma,sans-serif}
 nav,footer,h2,li,ul,aside{display:flex;align-items:center;gap:9px}
 footer,aside{justify-content:space-between}
 nav{flex-wrap:wrap;column-gap:18px}
 .sep{font-weight:400;color:#003de5;margin:0 .2em}
-h1 span{color:#003de5}
+h1 span{color:#0000cc}
 a{color:#0000cc;text-underline-offset:2px}
-a:hover{color:#a32d00}
+a:hover{color:#a00000}
+:focus-visible{outline:2px solid #0000cc;outline-offset:3px}
 h1{font:bold clamp(32px,5vw,46px) Arial;letter-spacing:-.04em;margin:48px 0 24px}
 section{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 article{border:1px solid #999;display:flex;flex-direction:column;min-width:0}
-h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#eee;border-bottom:1px solid #aaa}
+h2{font:bold 19px Arial;margin:0;padding:11px 15px;background:#e7e7e7;border-bottom:1px solid #a4a4a4}
 svg{width:21px;height:21px}
 .art{height:184px;display:grid;place-content:center;justify-items:center;border-bottom:1px solid #bbb}
 .a0{background:#e5edff}
@@ -34,9 +35,9 @@ p{margin:17px;flex:1}
 ul{list-style:none;padding:0;margin:6px 16px 18px;font-size:12px;gap:12px;flex-wrap:wrap}
 li{gap:4px}li svg{width:17px;height:17px}
 footer{padding:13px 16px;border-top:1px solid #ccc;font-size:13px}
-.button{background:linear-gradient(white,#ddd);border:1px solid;border-color:#aaa #333 #333 #aaa;padding:5px 13px;color:black;text-decoration:none;font-weight:bold}
-.button:hover{background:#e6ecff;color:#0000cc}
-.button:active{border-color:#333 #aaa #aaa #333}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:33px;padding:0 15px;background:linear-gradient(#fff,#dcdcdc);border:1px solid #787878;border-radius:3px;box-shadow:inset 0 1px #fff5,0 1px 1px #0002;color:#080808;text-decoration:none;font-weight:bold}
+.button:hover{color:#080808;box-shadow:inset 0 0 0 1px #92bff4,0 1px 2px #0002}
+.button:active{background:linear-gradient(#dcdcdc,#fff)}
 aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-size:12px;flex-wrap:wrap}
 @media(max-width:940px){section{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}}
 @media(max-width:600px){h1{margin-top:26px}body{padding:0 14px}}
@@ -44,11 +45,8 @@ aside{margin:30px 0;padding:14px 0;border-top:1px solid #aaa;color:#555;font-siz
 <main><h1>Mis proyectos<span>.</span></h1>
 <section aria-label="Aplicaciones web">
 <article>
-<h2><svg aria-hidden="true" style="color:#003de5" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16 16" fill="#003de5" shape-rendering="crispEdges">
-  
-  <path d="M5 0h3v4H7v5H6v5H5v2H2v-2h1V9h1V4h1z
-           M11 0h3v4h-1v5h-1v5h-1v2H8v-2h1V9h1V4h1z
-           M1 4h15v3H1z M0 10h15v3H0z"/>
+<h2><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#ff6719">
+  <path fill-rule="evenodd" d="M16 1C7.7 1 1 7.5 1 15.5S7.7 30 16 30h2.5a3.5 3.5 0 0 0 2.7-5.8l-1.6-1.8a2 2 0 0 1 1.5-3.4H25a6 6 0 0 0 6-6C31 6.4 24.3 1 16 1ZM9 8a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM17 5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM25 9a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM7 17a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z"/>
 </svg>
 Colorín</h2>
 <div class="art a0" aria-hidden="true"><div class="palette"><i style="background:#173780"></i><i style="background:#315fff"></i><i style="background:#83c8ff"></i><i style="background:#ffe997"></i><i style="background:#ff7647"></i></div><code>#315FFF</code></div>
