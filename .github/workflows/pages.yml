@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency: pages
@@ -19,6 +19,20 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Renovar solo la captura de Colorín
+        run: node scripts/capturas.mjs --colorin
+      - name: Guardar la nueva captura
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/previews/colorin.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Mejora la captura real de Colorín"
+            git push origin HEAD:main
+          fi
       - run: mkdir public && cp -R index.html assets public/
       - uses: actions/upload-pages-artifact@v3
         with:
