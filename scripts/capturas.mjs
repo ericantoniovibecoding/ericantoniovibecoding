@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
 const base = 'https://ericantoniovibecoding.github.io/';
-const output = 'public/assets/previews';
+const output = 'assets/previews';
 const endpoint = 'http://127.0.0.1:9515';
 const temp = await mkdtemp(join(tmpdir(), 'catalogo-'));
 const demo = join(temp, 'StackShot-ejemplo.png');

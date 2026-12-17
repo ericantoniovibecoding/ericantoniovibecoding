@@ -11,4 +11,6 @@ Hice estos proyectos con ayuda de la IA por curiosidad.
 - [QRetro](https://ericantoniovibecoding.github.io/QRetro/) — generador de códigos QR.
 - [Linux Lab SOM](https://ericantoniovibecoding.github.io/linux-lab-som/) — práctica interactiva de Linux para Sistemas Operativos Monopuesto.
 
-Las imágenes del catálogo son capturas de las aplicaciones reales, tomadas automáticamente con Chromium durante la publicación en GitHub Pages mediante `scripts/capturas.mjs`. Las entradas de demostración se crean únicamente para mostrar su funcionamiento.
+Las imágenes del catálogo son capturas de las aplicaciones reales, tomadas con Chrome mediante `scripts/capturas.mjs` y guardadas en `assets/previews/`. Las entradas de demostración se crean únicamente para mostrar su funcionamiento.
+
+Para renovar las imágenes, ejecuta `node scripts/capturas.mjs` con Node.js 22 o superior, Chrome y ChromeDriver instalados. Las nuevas capturas pueden revisarse antes de subirlas al repositorio.
